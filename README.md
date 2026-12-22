@@ -52,43 +52,6 @@
 
 ---
 
-## 🚀 Setup & Local Development
-
-### Prerequisites
-* Node.js (v18 or higher recommended)
-* npm or bun
-
-### Installation
-
-1. **Clone the repository and install dependencies**:
-   ```bash
-   npm install
-   ```
-
-2. **Configure Environment Variables** *(optional for local dev)*:
-   Create a `.env` file based on `.env.example`:
-   ```env
-   GEMINI_API_KEY=your_gemini_api_key_here
-   ```
-
-3. **Start the Development Server**:
-   ```bash
-   npm run dev
-   ```
-   The application will be accessible at `http://localhost:3000`.
-
-4. **Production Build**:
-   ```bash
-   npm run build
-   ```
-
-5. **Type Checking & Linting**:
-   ```bash
-   npm run lint
-   ```
-
----
-
 ## 👥 Demo Accounts & Quick Switch
 
 Hiwaya includes pre-configured profiles accessible from the login screen:
